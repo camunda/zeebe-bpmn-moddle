@@ -1715,6 +1715,68 @@ describe('read', function() {
     });
 
 
+    describe('zeebe:Case', function() {
+
+      it('on Process', async function() {
+
+        // given
+        var xml = readFile('test/fixtures/xml/zeebe-case.part.bpmn');
+
+        // when
+        const {
+          rootElement: process
+        } = await moddle.fromXML(xml, 'bpmn:Process');
+
+        // then
+        expect(process).to.jsonEqual({
+          $type: 'bpmn:Process',
+          id: 'process-1',
+          extensionElements: {
+            $type: 'bpmn:ExtensionElements',
+            values: [
+              {
+                $type: 'zeebe:Case',
+                title: 'loanTitle',
+                caseForm: 'loan-case-details'
+              }
+            ]
+          }
+        });
+      });
+
+    });
+
+
+    describe('zeebe:Stage', function() {
+
+      it('on AdHocSubProcess', async function() {
+
+        // given
+        var xml = readFile('test/fixtures/xml/zeebe-stage.part.bpmn');
+
+        // when
+        const {
+          rootElement: adHocSubProcess
+        } = await moddle.fromXML(xml, 'bpmn:AdHocSubProcess');
+
+        // then
+        expect(adHocSubProcess).to.jsonEqual({
+          $type: 'bpmn:AdHocSubProcess',
+          id: 'AdHocSubProcess_1',
+          extensionElements: {
+            $type: 'bpmn:ExtensionElements',
+            values: [
+              {
+                $type: 'zeebe:Stage'
+              }
+            ]
+          }
+        });
+      });
+
+    });
+
+
     describe('zeebe:BindingTypeSupported', function() {
 
       describe('zeebe:bindingType', function() {

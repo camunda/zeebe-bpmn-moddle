@@ -124,4 +124,11 @@ describe('import -> export roundtrip', function() {
 
   });
 
+
+  describe('zeebe:Case', function() {
+
+    it('should keep zeebe:case and zeebe:stage', validateExport('test/fixtures/xml/zeebe-case.bpmn'));
+
+  });
+
 });
