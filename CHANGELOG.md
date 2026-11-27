@@ -6,6 +6,8 @@ All notable changes to [zeebe-bpmn-moddle](https://github.com/camunda/zeebe-bpmn
 
 ___Note:__ Yet to be released changes appear here._
 
+* `FEAT`: add `zeebe:Case` marker on `bpmn:Process` and `zeebe:Stage` marker, with `alternative`, on `bpmn:SubProcess`
+
 ## 2.0.1
 
 * `FIX`: remove unsupported `variableNames` from `zeebe:ConditionalFilter` ([#97](https://github.com/camunda/zeebe-bpmn-moddle/pull/97))

@@ -710,6 +710,43 @@
       ]
     },
     {
+      "name": "Case",
+      "superClass": [
+        "Element"
+      ],
+      "meta": {
+        "allowedIn": [
+          "bpmn:Process"
+        ]
+      },
+      "properties": [
+        {
+          "name": "title",
+          "type": "String",
+          "isAttr": true
+        }
+      ]
+    },
+    {
+      "name": "Stage",
+      "superClass": [
+        "Element"
+      ],
+      "meta": {
+        "allowedIn": [
+          "bpmn:SubProcess"
+        ]
+      },
+      "properties": [
+        {
+          "name": "alternative",
+          "type": "Boolean",
+          "isAttr": true,
+          "default": false
+        }
+      ]
+    },
+    {
       "name": "BindingTypeSupported",
       "isAbstract": true,
       "extends": [
