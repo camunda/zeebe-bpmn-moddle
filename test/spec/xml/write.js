@@ -1000,14 +1000,12 @@ describe('write', function() {
 
       // given
       const moddleElement = moddle.create('zeebe:ConditionalFilter', {
-        variableNames: 'foo,bar',
         variableEvents: 'create,update'
       });
 
       const expectedXML = normalizeXMLWhitespace(`
         <zeebe:conditionalFilter 
         xmlns:zeebe="http://camunda.org/schema/zeebe/1.0" 
-        variableNames="foo,bar" 
         variableEvents="create,update" />
       `);
 

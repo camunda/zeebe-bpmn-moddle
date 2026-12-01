@@ -1988,7 +1988,6 @@ describe('read', function() {
                 values: [
                   {
                     $type: 'zeebe:ConditionalFilter',
-                    variableNames: 'foo,bar',
                     variableEvents: 'create,update'
                   }
                 ]

@@ -772,11 +772,6 @@
       },
       "properties": [
         {
-          "name": "variableNames",
-          "isAttr": true,
-          "type": "String"
-        },
-        {
           "name": "variableEvents",
           "isAttr": true,
           "type": "String"
