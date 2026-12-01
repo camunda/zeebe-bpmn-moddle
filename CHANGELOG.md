@@ -6,6 +6,8 @@ All notable changes to [zeebe-bpmn-moddle](https://github.com/camunda/zeebe-bpmn
 
 ___Note:__ Yet to be released changes appear here._
 
+* `FIX`: remove unsupported `variableNames` from `zeebe:ConditionalFilter` ([#97](https://github.com/camunda/zeebe-bpmn-moddle/pull/97))
+
 
 ## 2.0.0
 
