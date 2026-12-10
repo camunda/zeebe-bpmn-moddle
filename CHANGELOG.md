@@ -6,7 +6,9 @@ All notable changes to [zeebe-bpmn-moddle](https://github.com/camunda/zeebe-bpmn
 
 ___Note:__ Yet to be released changes appear here._
 
-* `FEAT`: add `zeebe:Case` marker on `bpmn:Process` and `zeebe:Stage` marker, with `alternative`, on `bpmn:SubProcess`
+## 2.1.0
+
+* `FEAT`: add `zeebe:Case` marker on `bpmn:Process` and `zeebe:Stage` marker, with `alternative`, on `bpmn:SubProcess` ([#96](https://github.com/camunda/zeebe-bpmn-moddle/pull/96))
 
 ## 2.0.1
 
